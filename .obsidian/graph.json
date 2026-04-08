@@ -1,0 +1,11 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "colorGroups": [
+    { "query": "path:Layers", "color": { "a": 1, "rgb": 5046016 } },
+    { "query": "path:Engines", "color": { "a": 1, "rgb": 16744448 } }
+  ]
+}
